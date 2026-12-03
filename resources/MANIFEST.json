@@ -1,0 +1,830 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-03",
+  "total_files": 102,
+  "summary": {
+    "styles": 7,
+    "fonts": 6,
+    "icons_cc0_svg": 87,
+    "icons_license": 1,
+    "provenance": 1
+  },
+  "files": [
+    {
+      "path": "PROVENANCE.md",
+      "category": "provenance",
+      "bytes": 1963,
+      "sha256": "6b4cd1adc5da9971055f3e69ba4df38f64b1c282af2186111dc5f8b05b510b82",
+      "license": "Apache-2.0 (ChemStudio)",
+      "source": "ChemStudio"
+    },
+    {
+      "path": "fonts/AUTHORS",
+      "category": "font",
+      "bytes": 379,
+      "sha256": "b627404917ef824675cb24c32e2facd0b57650627955f3fc3d8a8863c5d0adfc",
+      "license": "SIL OFL 1.1",
+      "source": "github.com/liberationfonts/liberation-fonts release 2.1.5 (liberation-fonts-ttf-2.1.5.tar.gz)"
+    },
+    {
+      "path": "fonts/LICENSE",
+      "category": "font",
+      "bytes": 4414,
+      "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+      "license": "SIL OFL 1.1",
+      "source": "github.com/liberationfonts/liberation-fonts release 2.1.5 (liberation-fonts-ttf-2.1.5.tar.gz)"
+    },
+    {
+      "path": "fonts/LiberationSans-Bold.ttf",
+      "category": "font",
+      "bytes": 414456,
+      "sha256": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+      "license": "SIL OFL 1.1",
+      "source": "github.com/liberationfonts/liberation-fonts release 2.1.5 (liberation-fonts-ttf-2.1.5.tar.gz)"
+    },
+    {
+      "path": "fonts/LiberationSans-BoldItalic.ttf",
+      "category": "font",
+      "bytes": 408996,
+      "sha256": "698da70fc191cc5f33ad4d6d3fe830fe4624b898ea2e3169955928b7c491f1ee",
+      "license": "SIL OFL 1.1",
+      "source": "github.com/liberationfonts/liberation-fonts release 2.1.5 (liberation-fonts-ttf-2.1.5.tar.gz)"
+    },
+    {
+      "path": "fonts/LiberationSans-Italic.ttf",
+      "category": "font",
+      "bytes": 415816,
+      "sha256": "e5bae5c4cde31f22142753855f4f8fb86da6ff39955ed3c0a11248b0d16948b0",
+      "license": "SIL OFL 1.1",
+      "source": "github.com/liberationfonts/liberation-fonts release 2.1.5 (liberation-fonts-ttf-2.1.5.tar.gz)"
+    },
+    {
+      "path": "fonts/LiberationSans-Regular.ttf",
+      "category": "font",
+      "bytes": 410712,
+      "sha256": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+      "license": "SIL OFL 1.1",
+      "source": "github.com/liberationfonts/liberation-fonts release 2.1.5 (liberation-fonts-ttf-2.1.5.tar.gz)"
+    },
+    {
+      "path": "icons/bioicons-cc0/LICENSE",
+      "category": "vector_icon",
+      "bytes": 1139,
+      "sha256": "ed154317700765ee511c2abb47f1778b591e79b9cc82f46c2dcdb98544b6724f",
+      "license": "MIT (upstream Bioicons repository license file; the included SVGs are CC0-1.0)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/Hanna/Beaker_water_stir_bar.svg",
+      "category": "vector_icon",
+      "bytes": 7958,
+      "sha256": "f48573a4cf48974a16ba14f335f70793960c5b74ab125bf9b1b263479e737cc0",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/alloy-gas.svg",
+      "category": "vector_icon",
+      "bytes": 21248,
+      "sha256": "bf173458c784145e07b3cbf10fdc0e6a7a9be4992f3140e6955cd4e5005fe7cf",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/alloy.svg",
+      "category": "vector_icon",
+      "bytes": 19135,
+      "sha256": "636206615cacaf3e883836036adea0f073b21ffff26d7a5c871d2f4079cccffd",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/bottle-brown-protected.svg",
+      "category": "vector_icon",
+      "bytes": 6922,
+      "sha256": "6db02a6e118c00ac87ab99e6ac5cd67b786f784994051f055199f1d761a86fcc",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/bottle-transparent-protected-2d.svg",
+      "category": "vector_icon",
+      "bytes": 5063,
+      "sha256": "558bfb0cd1c65eac10553afb29c1eef5e5c6d63bbe043d0574ee8a3755390c83",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/bottles-translucent-2d.svg",
+      "category": "vector_icon",
+      "bytes": 7587,
+      "sha256": "8cc801b3686bc67d1790b39819818d829cc3139814b547643d381b9298d3366c",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/brown-bottles-2d.svg",
+      "category": "vector_icon",
+      "bytes": 7318,
+      "sha256": "6cc02a326ae83ee91a56151c78d1c1cc4cd655e2710829cf28aba241acbb03a7",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/emulsion.svg",
+      "category": "vector_icon",
+      "bytes": 46098,
+      "sha256": "876bb6ddadabb9ecf7be87e5856a0b82fdc7de4e4b11abef1c6bcba9e875595e",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-bubble.svg",
+      "category": "vector_icon",
+      "bytes": 18250,
+      "sha256": "a0be5daadd0d04c514040d8585358841be698fd57b1e00b08964800a6906308b",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-foam.svg",
+      "category": "vector_icon",
+      "bytes": 37840,
+      "sha256": "cbe7cb8ba19342f170fe288b9a341fc14a22e51ebce74a608f63f81b2a44f54b",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-salt-solution.svg",
+      "category": "vector_icon",
+      "bytes": 42797,
+      "sha256": "9f98733706578d5df7fbed4e004197d3f31ccd3dfa565053c505f6b0b78ee858",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-smoke.svg",
+      "category": "vector_icon",
+      "bytes": 6958,
+      "sha256": "6e3267c62b5244408d6225bae599bb3fe46e3ca183c3cbe7080dbdb791583be0",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-solids.svg",
+      "category": "vector_icon",
+      "bytes": 28691,
+      "sha256": "83844937f89dd5c06940fd67721a44ad369f2452fb47ab28e8b887b468107fa1",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-solution-gasbubbles.svg",
+      "category": "vector_icon",
+      "bytes": 42643,
+      "sha256": "608ad2bd5a85739e230241a5ddd8ae08e9f3ad1479c2ba4ff3182c0113d89dd4",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-solution.svg",
+      "category": "vector_icon",
+      "bytes": 42395,
+      "sha256": "965912aefee610f42f072bfa288204890bebd5381a998f1607ee70fdb7cc384d",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/particles-suspension.svg",
+      "category": "vector_icon",
+      "bytes": 45986,
+      "sha256": "cacd1545b1f55dcbbbc676cccc572aa63f7d0916902295907c6eb96cbf3cc8e7",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-1-1000ml.svg",
+      "category": "vector_icon",
+      "bytes": 1393,
+      "sha256": "5c08dc97d5cf910e427f3d1502023552ff99e64f1f511be7a82fc09a0f293626",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-1-100ml.svg",
+      "category": "vector_icon",
+      "bytes": 1339,
+      "sha256": "c8420f2d13abedd41585be3248a83e778696179df3c556620307bc493e765b93",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-1-2000ml.svg",
+      "category": "vector_icon",
+      "bytes": 1412,
+      "sha256": "4e559b5b2d5f786cc8c555de75d1427cf41d29133e4d3236e72a3866e0941cb1",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-1-250ml.svg",
+      "category": "vector_icon",
+      "bytes": 1390,
+      "sha256": "02b319f264d1a74eb14b891d959f4dab0dbc631e7a602e4c2b855dd1cdcba072",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-1-500ml.svg",
+      "category": "vector_icon",
+      "bytes": 1316,
+      "sha256": "b43df6ceb13095ed87ed244f2991e004766297c7307491afaf4d58b85061ba43",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-1-50ml.svg",
+      "category": "vector_icon",
+      "bytes": 1337,
+      "sha256": "9a53a0f85cf69663e6aac3a21b763daff2003eaeb0dd37f97877ff51520d9c0f",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-2-1000ml.svg",
+      "category": "vector_icon",
+      "bytes": 2264,
+      "sha256": "9ed8d05db50c0e2be9cdc46f286d1057877b0fe1244537a6f3eaef9560f00b25",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-2-100ml.svg",
+      "category": "vector_icon",
+      "bytes": 2142,
+      "sha256": "04bbb25296d8ce865a250376236b6d2b3662cd6d38f7a72eb3ee352002a1c7e5",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-2-250ml.svg",
+      "category": "vector_icon",
+      "bytes": 2266,
+      "sha256": "002eaac5e021fedb6cb808404d521599bbb40730b4583d728b3d4a221cc8f876",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/round-bottomed-flask-2-500ml.svg",
+      "category": "vector_icon",
+      "bytes": 2203,
+      "sha256": "373c85311fcb1b8e66fdb8e261a505feab0e144baa87b05d2ab2c261b6352179",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/OpenClipart/u-tube.svg",
+      "category": "vector_icon",
+      "bytes": 17969,
+      "sha256": "98efc658615c9a3979abcdfc0c6c22f817ef3e5571209183a57661aec4eefbe8",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/chemistry/nUll/Beaker_water.svg",
+      "category": "vector_icon",
+      "bytes": 7803,
+      "sha256": "da67fca890b750bebf07a2a51fab41f0f0ce3401847c4f4dd73438106d653f88",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Derek-Croote/flow-cytometer-cell-sorter.svg",
+      "category": "vector_icon",
+      "bytes": 3877,
+      "sha256": "d0d219b298d6aa72e3f5a7a57e0dd9786008bdddcb907dc83ec7652162cd9044",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Derek-Croote/microscope-cartoon.svg",
+      "category": "vector_icon",
+      "bytes": 42380,
+      "sha256": "221fdbc41b1d2b53b996cc100a10d5a91f2ac4474518e813de648deb116bbe5c",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Derek-Croote/round-bottomed-flask-cartoon.svg",
+      "category": "vector_icon",
+      "bytes": 12807,
+      "sha256": "4538a34eeb0c62ec1790f9fb2b18bae3cde9246cec27f1007b4ccc7b45bcdba5",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Derek-Croote/simple-syringe-cartoon.svg",
+      "category": "vector_icon",
+      "bytes": 10438,
+      "sha256": "3768f48e0c507abf0bfa249c2067333fba8c610a320663f74edd9e509b7d0c34",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Erick-Hernández-López/tubo_de_recoleccion_de_sangre.svg",
+      "category": "vector_icon",
+      "bytes": 16327,
+      "sha256": "4cbc7cf91bd407f423e9bd24426355863ebc2bf10b5dcb1559f594c29f8b17d2",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Geomicrobio/120ml_Vial.svg",
+      "category": "vector_icon",
+      "bytes": 14552,
+      "sha256": "f8c6af9c1cec8613e254af5045ae9b88021123694ce4c0de35958b6c15a2e24b",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Graham-Delafield/chromatography.svg",
+      "category": "vector_icon",
+      "bytes": 16115,
+      "sha256": "61810fbba254927ffda500dafc9bdd8bfb55576d3cc6b4973775a50d16d4b6e4",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/James-Lloyd/Pipette.svg",
+      "category": "vector_icon",
+      "bytes": 429624,
+      "sha256": "ebc30fafb2046ec3648259b6215569b309561de06157845e0f071e57bf46eb4f",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/erlenmeyer_filled.svg",
+      "category": "vector_icon",
+      "bytes": 11376,
+      "sha256": "76bcda42deb66dc8cfe058aa048b63cde509dff35b56ba20ad39324699afd22b",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/incubator.svg",
+      "category": "vector_icon",
+      "bytes": 35121,
+      "sha256": "39b9216d09b1c65024b5ba9bf2fe5a583615a759671976a3b9ba99dcd94c53b6",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/ln2_tank.svg",
+      "category": "vector_icon",
+      "bytes": 17336,
+      "sha256": "cb8f9ec0be788af17888cf95be18ff34547559dfc0ec1903a3d4b87f07cf871c",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/qpcr_machine.svg",
+      "category": "vector_icon",
+      "bytes": 17402,
+      "sha256": "3b23755034160d0b211c42fb3feea9e44e5e16b3df690a6c79d1db6bbd2b45b7",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/sonicator.svg",
+      "category": "vector_icon",
+      "bytes": 45336,
+      "sha256": "7da6dbf29604f36c508c609484405887dd8ff780aa36d2e9af0139d831ef5d3d",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/tecan-plate-reader.svg",
+      "category": "vector_icon",
+      "bytes": 15129,
+      "sha256": "06ca4fb2394ad8af09425d6d69242f78e15bb2b017be295b796e2d8106752570",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/vortex_mixer.svg",
+      "category": "vector_icon",
+      "bytes": 35448,
+      "sha256": "d9df09a6bd1ed3dc3c9d481497e5dfbb93501d63e85ead84edd49ab846430831",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/KeHan/water_bath.svg",
+      "category": "vector_icon",
+      "bytes": 32949,
+      "sha256": "62fc6766b00413b8f70348c3eb85e163009e912ffc669f96be511bf72512b37e",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Luis-Vollmers/bomb-caloriemeter.svg",
+      "category": "vector_icon",
+      "bytes": 31660,
+      "sha256": "d17f817b86653b5564ec87ccde4e38221dc8303385b595f857072469286179b3",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Marcel_Tisch/T75_flask.svg",
+      "category": "vector_icon",
+      "bytes": 4020,
+      "sha256": "7be7d415945f5b77985e590aa62eb17af548cfcb45ae4633154b02db7182900b",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Marcel_Tisch/bioreactor.svg",
+      "category": "vector_icon",
+      "bytes": 8281,
+      "sha256": "a404c7d4750abe88916817a9d9b6089a3702767f85d8743b3dace326a4460940",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Marcel_Tisch/micro_carrier.svg",
+      "category": "vector_icon",
+      "bytes": 2172,
+      "sha256": "ea80b6edae70206baa6ebb13fc126f08dcaacc84e23a092dfdca37286b782a90",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Marcel_Tisch/microfluids_chip.svg",
+      "category": "vector_icon",
+      "bytes": 1883,
+      "sha256": "ee3d68ed586f9996d0beef06e100606d25bddb72b27eaa0c20a3c6431047aba0",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Marcel_Tisch/recording_pipette.svg",
+      "category": "vector_icon",
+      "bytes": 1091,
+      "sha256": "59725003c6e4a20ce65aa9448e9898b9e4f14e5868dd53507167c4b2a62dfde3",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Marcel_Tisch/spinning_flask.svg",
+      "category": "vector_icon",
+      "bytes": 89440,
+      "sha256": "d41aa76bf16a9a37fce5d47edd1681028d8aea1e3d04206765a887c49893f175",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/clamp-2d-closed.svg",
+      "category": "vector_icon",
+      "bytes": 1898,
+      "sha256": "b7080d2eef4a4d67d118f5c87fe0c35c1360c0a8eda81edd3a0c85b1f8dc0273",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/clamp-2d-open.svg",
+      "category": "vector_icon",
+      "bytes": 1905,
+      "sha256": "0fea3cf0ccbf5c24c8a22d81ded20d3ab923d4453202de7d90e19c2daf17b655",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/clamp-2d-side.svg",
+      "category": "vector_icon",
+      "bytes": 2078,
+      "sha256": "26d70d209dce48196e681af9df03bc31a21a59c7619cfc8c6c319182083c9ea5",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/dewar-big.svg",
+      "category": "vector_icon",
+      "bytes": 22906,
+      "sha256": "fb44864802146d0a4e81b2b73bea41458bb3c48062c5dfb43ba420983920dc70",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/distillation.svg",
+      "category": "vector_icon",
+      "bytes": 27646,
+      "sha256": "11fb780ca40fa91cea11def6796086f68111e1abef5d5a70cb4d8cce76960eef",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/dropper-bottles.svg",
+      "category": "vector_icon",
+      "bytes": 19103,
+      "sha256": "4a1d8e89c0b647c28bb4cf01dfd18c57b37725626808b2f77bd1fd055bc41838",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/dropper-glas.svg",
+      "category": "vector_icon",
+      "bytes": 2272,
+      "sha256": "33d3822167394ea23041e19a702540494fb6d6b47489af9870c5350d70a64e22",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/dropper-plastic.svg",
+      "category": "vector_icon",
+      "bytes": 2831,
+      "sha256": "68414e222cc3f807d240b95f3c6732a209eaec4ee8cde2ba7a7829038c4cb264",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/dropper.svg",
+      "category": "vector_icon",
+      "bytes": 3752,
+      "sha256": "7c6a51281875ec60822db36ec31ae23b8be9760c602ccdc449340d4f1c30a7af",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/fractional-distillation.svg",
+      "category": "vector_icon",
+      "bytes": 34522,
+      "sha256": "ef287a3ac0af88d72bb584d25eb754b41947937e9015457e263754be6072bec9",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/glass-rod.svg",
+      "category": "vector_icon",
+      "bytes": 644,
+      "sha256": "8b3864389de7ac1e58367ffa5aca9cbf1c98a97455b647da3be179e7c2cab118",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/lab-tong.svg",
+      "category": "vector_icon",
+      "bytes": 3949,
+      "sha256": "9bb027817ebe23ac181e76e623616bd56f3e80b143642f9052be8ef6573ebafa",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/laboratory-scissor-jack.svg",
+      "category": "vector_icon",
+      "bytes": 2763,
+      "sha256": "5b5f8f77bc56034cd7bd109743ffb9d08587b0fa7c61c91f1fb3abc92bea59b6",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/laboratory-stands.svg",
+      "category": "vector_icon",
+      "bytes": 59893,
+      "sha256": "3c4ed4e73c941390fbb064cfb1ee202efc0e912bd92d6306f288fa3343d7a662",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/spatula-side.svg",
+      "category": "vector_icon",
+      "bytes": 393,
+      "sha256": "cfd347ce02a401dd12a4a9848c78100dc56b7c90270261ef3f3980e7f8d63fb7",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/spatula-top.svg",
+      "category": "vector_icon",
+      "bytes": 480,
+      "sha256": "99ef7754f5e8f795345f9bfb07e4a3a6048c5cd99a37c1ded1595fa54a9c3100",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/spoon-spatula-side.svg",
+      "category": "vector_icon",
+      "bytes": 937,
+      "sha256": "b8fe88a73dee48b073aec00b8f16a821402357bcccc7a87a02e5eebae2d2e5dc",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/OpenClipart/spoon-spatula-top.svg",
+      "category": "vector_icon",
+      "bytes": 913,
+      "sha256": "9c7e210d87777c63b7d7aaea3a82fbd283bf1ce643580f1f2e3f6a4f9ecbc16d",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Paulina-Betancur/CASA.svg",
+      "category": "vector_icon",
+      "bytes": 3686929,
+      "sha256": "da2074814a0273f67c2f0109ec7a54fe09218596d8c988b230326c4001a70bb6",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Samuel-Nestor-Meckoni/weck-jar-with-media.svg",
+      "category": "vector_icon",
+      "bytes": 3096,
+      "sha256": "41c24bca1285ebac567c906ba51570abbb8a429bccf0f24fc0d913e0d170bc72",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Sasha_Sundstrom/Agilent_HPLC.svg",
+      "category": "vector_icon",
+      "bytes": 141782,
+      "sha256": "4f1bd158bd64530d310115ece4d30f020bba7b0d2d77023c613eaf550e965b7a",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Sasha_Sundstrom/FTIR-spectrometer.svg",
+      "category": "vector_icon",
+      "bytes": 108930,
+      "sha256": "3311c5b99fc053eeaafc3f1a67de266816a9ac8da5a1c22e5a8e6b2a28afd6a8",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Sasha_Sundstrom/NMR-spectrometer-2.svg",
+      "category": "vector_icon",
+      "bytes": 198652,
+      "sha256": "e142358dd4e35880ea0100f7eeb2cdf4e5128ada58d5188c122ad03ce1c02f8b",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Sasha_Sundstrom/gas-chromatograph-GC.svg",
+      "category": "vector_icon",
+      "bytes": 66422,
+      "sha256": "486323f8329c41bf6f763ecc30b734e72db4edfab9cb2d1097bc2ba5e1bf605c",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Sasha_Sundstrom/mass-spectrometer-MS.svg",
+      "category": "vector_icon",
+      "bytes": 90127,
+      "sha256": "808b742517f2baad8889379364c7c93cf4013a87b4937c3453938db17cbe44ba",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Simon_Dürr/aekta-pure.svg",
+      "category": "vector_icon",
+      "bytes": 298246,
+      "sha256": "4af5305b13a995d10f0856951cfa9c1fc2911a4f662ab9d273406d090ab6d7a6",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xavax/1000_ml_Erlenmeyer_flask.svg",
+      "category": "vector_icon",
+      "bytes": 9050,
+      "sha256": "d2a72acdae666fb2564c1b3ab223284d86d7391878bb87ef8b6aec7f30f59755",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xavax/Beakers.svg",
+      "category": "vector_icon",
+      "bytes": 21165,
+      "sha256": "2bd67b8dc6fd6a7958cc1b9eb3e2ff24573f44e83b45381d6688db0ce2099a84",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xavax/Fernbach_Flask.svg",
+      "category": "vector_icon",
+      "bytes": 4982,
+      "sha256": "6065253b9918dddde81f008f0b9c034d2936807326207baa6a9969d6ec6c417f",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xavax/Graduated_Cylinder_low_form_250ml.svg",
+      "category": "vector_icon",
+      "bytes": 14540,
+      "sha256": "2288c1d87bb511653dc8a7c6240ab327b98e68e73f9c55b76642dadc93eb63c8",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xavax/Graduated_Cylinder_tall_form_250ml.svg",
+      "category": "vector_icon",
+      "bytes": 30684,
+      "sha256": "afb8d0126bc06eaaae848f3062cabb6812266dd3d32d75eb9e43d7743c34f00a",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xi-Chen/384well_pcr_plate_kelly.svg",
+      "category": "vector_icon",
+      "bytes": 507350,
+      "sha256": "1214952c23b32bad0c18397fa452a3fc332d7f9192da8f5632c74007e1c29b8a",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xi-Chen/384well_pcr_plate_sky.svg",
+      "category": "vector_icon",
+      "bytes": 507430,
+      "sha256": "6e6fcdbf3279870059776776bea6e8bd70925cc557edb41ed877ab49b14679d6",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xi-Chen/96well_pcr_plate_kelly.svg",
+      "category": "vector_icon",
+      "bytes": 154366,
+      "sha256": "2535a531e2ed84d62c6b0b448e967cad0de8d263085e9a47f5d5cdbb804c30d3",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xi-Chen/96well_pcr_plate_sky.svg",
+      "category": "vector_icon",
+      "bytes": 154374,
+      "sha256": "6a3e0cb076aa78ccccceab7e5568b6dd6fe59a4d2080d23a2e511ae2ee6ed125",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "icons/bioicons-cc0/lab_apparatus/Xi-Chen/singlecell_droplet_overloading.svg",
+      "category": "vector_icon",
+      "bytes": 88776,
+      "sha256": "300b10db543d3f2007003cc82863eb27d609c30d93a858fd4c0d1fbafe57e3e3",
+      "license": "CC0-1.0 (repo MIT)",
+      "source": "github.com/duerrsimon/bioicons (static/icons/cc-0/Chemistry & Lab_apparatus)"
+    },
+    {
+      "path": "styles/acs_1996.json",
+      "category": "style_preset",
+      "bytes": 1192,
+      "sha256": "d6d27679fa0615710145a4323177c2dc6eb8cd6abe657c999c75ced8a3294486",
+      "license": "ChemStudio (parameters derived from public publisher guidelines and Octet-Draw Apache-2.0)",
+      "source": "Generated from public journal guidelines + github.com/SamChemMan/Octet-Draw src/docstyle.ts"
+    },
+    {
+      "path": "styles/nature.json",
+      "category": "style_preset",
+      "bytes": 1252,
+      "sha256": "f5883f676b2f3c60831cdfed0528fce6716f20d9b14bafb7d9aad2d23b086dfc",
+      "license": "ChemStudio (parameters derived from public publisher guidelines and Octet-Draw Apache-2.0)",
+      "source": "Generated from public journal guidelines + github.com/SamChemMan/Octet-Draw src/docstyle.ts"
+    },
+    {
+      "path": "styles/presentation_16x9.json",
+      "category": "style_preset",
+      "bytes": 1070,
+      "sha256": "a8bdb95ffbc4b7f58fc34ce044fce097c90542b8647f66d81c4dde5230a004cc",
+      "license": "ChemStudio (parameters derived from public publisher guidelines and Octet-Draw Apache-2.0)",
+      "source": "Generated from public journal guidelines + github.com/SamChemMan/Octet-Draw src/docstyle.ts"
+    },
+    {
+      "path": "styles/rsc.json",
+      "category": "style_preset",
+      "bytes": 1164,
+      "sha256": "c35ff3cac4ef4c366210f846fe7d818f7cfd84e56a0a58303ed5e090317f95bb",
+      "license": "ChemStudio (parameters derived from public publisher guidelines and Octet-Draw Apache-2.0)",
+      "source": "Generated from public journal guidelines + github.com/SamChemMan/Octet-Draw src/docstyle.ts"
+    },
+    {
+      "path": "styles/schema.json",
+      "category": "style_preset",
+      "bytes": 3850,
+      "sha256": "1fdc052456128334505dc3ebce1e7d07271bdc5a8c2e741c8d273eb516d637a6",
+      "license": "ChemStudio (parameters derived from public publisher guidelines and Octet-Draw Apache-2.0)",
+      "source": "Generated from public journal guidelines + github.com/SamChemMan/Octet-Draw src/docstyle.ts"
+    },
+    {
+      "path": "styles/thieme_synthesis.json",
+      "category": "style_preset",
+      "bytes": 1205,
+      "sha256": "374cca0286cda027b9efb803a232db8d2d4d78bb53d84bfa338fe92f1a87e700",
+      "license": "ChemStudio (parameters derived from public publisher guidelines and Octet-Draw Apache-2.0)",
+      "source": "Generated from public journal guidelines + github.com/SamChemMan/Octet-Draw src/docstyle.ts"
+    },
+    {
+      "path": "styles/wiley_angewandte.json",
+      "category": "style_preset",
+      "bytes": 1177,
+      "sha256": "de207d80825f52b30d62696efaead6c0cd596cd85ecd8fe33c1cd27f90b8c492",
+      "license": "ChemStudio (parameters derived from public publisher guidelines and Octet-Draw Apache-2.0)",
+      "source": "Generated from public journal guidelines + github.com/SamChemMan/Octet-Draw src/docstyle.ts"
+    }
+  ]
+}

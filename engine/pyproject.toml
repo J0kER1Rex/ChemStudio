@@ -1,0 +1,16 @@
+[project]
+name = "chemstudio-engine"
+version = "0.1.0"
+description = "ChemStudio headless Python chemistry engine (RDKit + EPAM Indigo)"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "rdkit==2026.9.3",
+    "epam.indigo==1.49.0",
+    "pydantic==2.14.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]

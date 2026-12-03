@@ -1,0 +1,30 @@
+.app { display: flex; flex-direction: column; height: 100vh; font: 13px 'Segoe UI', sans-serif; }
+.toolbar { display: flex; gap: 6px; align-items: center; padding: 6px 8px; border-bottom: 1px solid #ccc; flex-wrap: wrap; }
+.toolbar .sep { width: 1px; height: 20px; background: #ccc; }
+.toolbar .doc { margin-left: auto; color: #555; }
+.banner { padding: 6px 8px; background: #fff3cd; border-bottom: 1px solid #e0c36c; display: flex; gap: 8px; align-items: center; }
+main { flex: 1; display: flex; min-height: 0; }
+.list { width: 200px; overflow: auto; border-right: 1px solid #ccc; display: flex; flex-direction: column; }
+.list button { text-align: left; border: 0; border-bottom: 1px solid #eee; background: none; padding: 6px 8px; cursor: pointer; }
+.list button.sel { background: #e3eefc; }
+.list small { display: block; color: #666; }
+.editor { flex: 1; min-width: 0; position: relative; }
+.panels { width: 340px; overflow: auto; border-left: 1px solid #ccc; padding: 0 8px; }
+.tabs { display: flex; gap: 4px; padding: 6px 0; }
+.tabs button.sel { font-weight: 600; }
+.preview { background: #fff; border: 1px solid #ddd; padding: 8px; text-align: center; }
+.preview img { width: 100%; height: auto; max-height: 420px; object-fit: contain; }
+table { border-collapse: collapse; width: 100%; }
+th { text-align: left; font-weight: 500; color: #555; padding: 2px 6px 2px 0; vertical-align: top; }
+td { padding: 2px 0; }
+.pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.ok { color: #1a7f37; }
+.err { color: #b42318; }
+.list h5 { margin: 8px 8px 2px; color: #555; }
+.row { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
+.row input { min-width: 0; flex: 1 1 90px; }
+.row input.icon-path { flex-basis: 100%; font-size: 0.85em; }
+td input[type='number'] { width: 64px; }
+.conditions { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; }
+.conditions textarea { width: 100%; box-sizing: border-box; }
+footer { padding: 4px 8px; border-top: 1px solid #ccc; color: #555; }

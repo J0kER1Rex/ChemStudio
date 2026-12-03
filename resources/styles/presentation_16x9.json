@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "presentation_16x9",
+  "name": "Presentation (2x ACS, 16:9 Slide)",
+  "revision": 1,
+  "units": "pt",
+  "bond": {
+    "length": 28.8,
+    "line_width": 1.2,
+    "bold_width": 4.0,
+    "spacing_percent": 18.0,
+    "hash_spacing": 5.0,
+    "chain_angle_deg": 120.0
+  },
+  "label": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 18.0,
+    "margin": 3.2,
+    "color": "#000000"
+  },
+  "caption": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 18.0,
+    "color": "#000000"
+  },
+  "canvas": {
+    "background": "transparent",
+    "columns_mm": {
+      "slide_16x9": [
+        338.67,
+        190.5
+      ]
+    }
+  },
+  "provenance": {
+    "source_ref": "2x proportional scaling of ACS Document 1996 for slide readability",
+    "verified_date": "2026-12-02",
+    "calibration_status": "verified_reference"
+  }
+}

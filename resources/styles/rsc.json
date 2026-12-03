@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "rsc",
+  "name": "RSC (Royal Society of Chemistry)",
+  "revision": 1,
+  "units": "pt",
+  "bond": {
+    "length": 12.2,
+    "line_width": 0.45,
+    "bold_width": 1.6,
+    "spacing_percent": 20.0,
+    "hash_spacing": 1.75,
+    "chain_angle_deg": 120.0
+  },
+  "label": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 7.0,
+    "margin": 1.25,
+    "color": "#000000"
+  },
+  "caption": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 7.0,
+    "color": "#000000"
+  },
+  "canvas": {
+    "background": "transparent",
+    "columns_mm": {
+      "single_column": [
+        83.0,
+        228.0
+      ],
+      "double_column": [
+        171.0,
+        228.0
+      ]
+    }
+  },
+  "provenance": {
+    "source_ref": "RSC Chemical Science Author Guidelines; cross-checked with Octet-Draw src/docstyle.ts (Apache-2.0)",
+    "verified_date": "2026-12-01",
+    "calibration_status": "pending_visual_calibration"
+  }
+}

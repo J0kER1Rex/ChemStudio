@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "apps/cli", "apps/desktop/src-tauri"]
+exclude = ["crates/svg2pdf"]
+
+# svg2pdf 0.13.0 with two HashMap iterations sorted, so a PDF with several fonts is byte-identical
+# across processes (GUI / CLI / MCP); see crates/svg2pdf/PATCH.md.
+[patch.crates-io]
+svg2pdf = { path = "crates/svg2pdf" }
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[profile.release]
+strip = true

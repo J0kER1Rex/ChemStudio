@@ -1,0 +1,8 @@
+ChemStudio
+Copyright 2026 ChemStudio contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes third-party software, fonts and icons under their own licenses;
+see THIRD_PARTY_NOTICES.md. It includes a modified copy of svg2pdf 0.13.0
+(crates/svg2pdf; changes listed in crates/svg2pdf/PATCH.md).

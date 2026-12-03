@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "nature",
+  "name": "Nature Portfolio",
+  "revision": 1,
+  "units": "pt",
+  "bond": {
+    "length": 10.8,
+    "line_width": 0.6,
+    "bold_width": 1.56,
+    "spacing_percent": 18.0,
+    "hash_spacing": 1.7,
+    "chain_angle_deg": 120.0
+  },
+  "label": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 6.0,
+    "margin": 1.19,
+    "color": "#000000"
+  },
+  "caption": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 6.0,
+    "color": "#000000"
+  },
+  "canvas": {
+    "background": "transparent",
+    "columns_mm": {
+      "single_column": [
+        89.0,
+        240.0
+      ],
+      "double_column": [
+        183.0,
+        240.0
+      ]
+    }
+  },
+  "provenance": {
+    "source_ref": "Nature Portfolio Chemical Structures Guide (nr-chemical-structures-guide.pdf) and Octet-Draw src/docstyle.ts (Apache-2.0)",
+    "reference_file": "resources/references/nature_nr-chemical-structures-guide.pdf",
+    "verified_date": "2026-12-02",
+    "calibration_status": "verified_reference"
+  }
+}

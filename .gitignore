@@ -1,0 +1,20 @@
+# Build output and environments
+target/
+apps/desktop/node_modules/
+apps/desktop/dist/
+apps/desktop/dist-selftest/
+engine/.venv/
+apps/desktop/src-tauri/gen/schemas/
+__pycache__/
+.pytest_cache/
+
+# Publisher author guides used for calibration only; not redistributable
+resources/references/
+
+# Internal stage plans and review notes
+ChemStudio_Technical_Design_v*.md
+
+# Documents and exports created while trying the app
+*.chemproj
+*.chemproj.lock
+*.chemproj.tmp*

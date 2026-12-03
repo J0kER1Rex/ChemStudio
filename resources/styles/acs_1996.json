@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "acs_1996",
+  "name": "ACS Document 1996",
+  "revision": 1,
+  "units": "pt",
+  "bond": {
+    "length": 14.4,
+    "line_width": 0.6,
+    "bold_width": 2.0,
+    "spacing_percent": 18.0,
+    "hash_spacing": 2.5,
+    "chain_angle_deg": 120.0
+  },
+  "label": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 10.0,
+    "margin": 1.6,
+    "color": "#000000"
+  },
+  "caption": {
+    "font_family": [
+      "Arial",
+      "Helvetica",
+      "Liberation Sans",
+      "Arimo",
+      "sans-serif"
+    ],
+    "size": 10.0,
+    "color": "#000000"
+  },
+  "canvas": {
+    "background": "transparent",
+    "columns_mm": {
+      "single_column": [
+        82.55,
+        241.3
+      ],
+      "double_column": [
+        177.8,
+        241.3
+      ]
+    }
+  },
+  "provenance": {
+    "source_ref": "ACS Author Guidelines (ACS Document 1996); IUPAC 2008 (DOI: 10.1351/pac200880020277); cross-checked with Octet-Draw src/docstyle.ts (Apache-2.0)",
+    "verified_date": "2026-12-02",
+    "calibration_status": "verified_reference"
+  }
+}
