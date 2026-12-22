@@ -2,7 +2,7 @@
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
   "productName": "ChemStudio",
   "mainBinaryName": "chemstudio-desktop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "identifier": "local.chemstudio.desktop",
   "build": {
     "frontendDist": "../dist",
