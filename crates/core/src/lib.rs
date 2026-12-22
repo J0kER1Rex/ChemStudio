@@ -1577,7 +1577,7 @@ impl Core {
 
     fn encode(&self, svg: &str, format: ImageFormat, dpi: f32) -> Result<Vec<u8>> {
         match format {
-            ImageFormat::Svg => Ok(svg.as_bytes().to_vec()),
+            ImageFormat::Svg => Ok(compose::size_in_pt(svg).into_bytes()),
             ImageFormat::Pdf => self.fonts.pdf(svg),
             ImageFormat::Png => self.fonts.png(svg, dpi),
         }

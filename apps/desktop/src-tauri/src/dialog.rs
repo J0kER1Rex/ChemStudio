@@ -10,7 +10,7 @@ use windows_sys::Win32::UI::Controls::Dialogs::{
 };
 
 pub const PROJECT_FILTER: &str = "ChemStudio project (*.chemproj)\0*.chemproj\0\0";
-pub const IMAGE_FILTER: &str = "Vector PDF (*.pdf)\0*.pdf\0SVG (*.svg)\0*.svg\0PNG, 600 ppi (*.png)\0*.png\0\0";
+pub const IMAGE_FILTER: &str = "Vector SVG, for PowerPoint (*.svg)\0*.svg\0Vector PDF (*.pdf)\0*.pdf\0PNG, 600 ppi (*.png)\0*.png\0\0";
 pub const IMPORT_FILTER: &str = "Structures and reactions (*.sdf;*.sd;*.mol;*.smi;*.smiles;*.ket;*.cdxml;*.cdx;*.inchi;*.txt;*.rxn;*.rsmi)\0\
     *.sdf;*.sd;*.mol;*.smi;*.smiles;*.ket;*.cdxml;*.cdx;*.inchi;*.txt;*.rxn;*.rsmi\0All files (*.*)\0*.*\0\0";
 

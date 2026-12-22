@@ -1,5 +1,5 @@
 //! SVG composer (fixed-bond-length grids, reaction schemes, figure pages) and the
-//! three publication encodings: SVG as is, vector PDF (svg2pdf) and lossless PNG (resvg).
+//! three publication encodings: SVG sized in pt, vector PDF (svg2pdf) and lossless PNG (resvg).
 //! Drawings are placed, never scaled, so every bond keeps the preset length.
 
 use std::path::{Path, PathBuf};
@@ -89,6 +89,14 @@ pub fn header(width: f64, height: f64) -> String {
         "<?xml version='1.0' encoding='UTF-8'?>\n<svg xmlns='http://www.w3.org/2000/svg' version='1.1' \
          width='{width:.3}px' height='{height:.3}px' viewBox='0 0 {width:.3} {height:.3}'>\n"
     )
+}
+
+/// The SVG file as written to disk: root width/height in pt. Drawings use 1 user unit = 1 pt but say `px`, which
+/// PowerPoint and browsers read as 1/96 in (75 % of the preset size). Only for files: usvg would scale pt by 4/3.
+pub fn size_in_pt(svg: &str) -> String {
+    let start = svg.find("<svg").unwrap_or(0);
+    let end = svg[start..].find('>').map_or(svg.len(), |i| start + i);
+    format!("{}{}{}", &svg[..start], svg[start..end].replace("px'", "pt'"), &svg[end..])
 }
 
 /// A drawing placed with its top-left corner at (x, y): a nested <svg> keeps its own viewBox.
@@ -390,6 +398,14 @@ mod tests {
         assert!(svg.contains("<svg x='0.000' y='35.000' xmlns"));
         assert_eq!(svg.matches("width='20px'").count(), 2, "cells keep their own size");
         assert!(grid(&[], 2, 5.0, &chars).is_err());
+    }
+
+    #[test]
+    fn exported_svg_states_its_size_in_pt() {
+        let (svg, _, _) = grid(&[cell(20.0, 10.0)], 1, 5.0, &chars).unwrap();
+        let out = size_in_pt(&svg);
+        assert!(out.contains("width='20.000pt' height='10.000pt' viewBox='0 0 20.000 10.000'"), "{out}");
+        assert!(out.contains("width='20px' height='10px'"), "nested drawings keep user units: {out}");
     }
 
     #[test]

@@ -14,17 +14,21 @@ def role(name, cmd):
 
 
 def tree_pids(root_pid):
-    """root_pid and all its descendants, with {pid: role} (see role())."""
+    """root_pid and all its descendants, with {pid: role} (see role()). Windows reuses process ids, so a child must
+    also have started after its parent."""
     procs = json.loads(subprocess.run(
         ["powershell", "-NoProfile", "-Command",
+         "[Console]::OutputEncoding = [Text.Encoding]::UTF8; "  # command lines may hold non-ASCII paths
          "ConvertTo-Json -Compress -InputObject @(Get-CimInstance Win32_Process | "
-         "Select-Object ProcessId,ParentProcessId,Name,CommandLine)"],
-        capture_output=True, text=True, check=True).stdout)
+         "Select-Object ProcessId,ParentProcessId,Name,CommandLine,@{n='Born';e={$_.CreationDate.Ticks}})"],
+        capture_output=True, encoding="utf-8", check=True).stdout)
+    born = {p["ProcessId"]: p["Born"] or 0 for p in procs}
     pids, changed = {int(root_pid)}, True
     while changed:
         changed = False
         for p in procs:
-            if p["ParentProcessId"] in pids and p["ProcessId"] not in pids:
+            parent = p["ParentProcessId"]
+            if parent in pids and p["ProcessId"] not in pids and born[p["ProcessId"]] >= born.get(parent, 0):
                 pids.add(p["ProcessId"])
                 changed = True
     return pids, {p["ProcessId"]: role(p["Name"], p["CommandLine"]) for p in procs if p["ProcessId"] in pids}

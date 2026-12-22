@@ -194,9 +194,10 @@ def test_gui_closed_loop(tmp_path):
     assert s["after_undo"] == {"revision": r0 + 2, "formula": formula("CC(=O)OCC")}
     assert s["after_redo"] == {"revision": r0 + 3, "formula": "C4H9NO"}
 
-    # Style switch drives the publication preview; preview bytes == exported file.
+    # Style switch drives the publication preview; preview == exported file, whose root size is in pt.
     assert s["style"] == {"doc": "nature", "preview": "nature", "bond": 10.8, "revision": r0 + 4}
-    assert Path(s["preview_vs_export"]["output"]).read_text() == s["preview_vs_export"]["preview_svg"]
+    exported = Path(s["preview_vs_export"]["output"]).read_text()
+    assert "pt' height='" in exported and exported.replace("pt'", "px'") == s["preview_vs_export"]["preview_svg"]
 
     # T07: GUI export == CLI render of the same molecule, byte for byte, in all three formats.
     assert s["gui_export"]["compared"] == {"svg": True, "pdf": True, "png": True}

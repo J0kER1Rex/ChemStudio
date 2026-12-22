@@ -17,7 +17,8 @@ access and no installer.
   conversion reports what the target format could not keep. 3D conformers and SDF properties are stored separately
   from the 2D drawing.
 - Draws with journal presets (ACS 1996, Nature, RSC, Wiley/Angewandte, Thieme, 16:9 slides) at a fixed bond length.
-  Output is vector SVG, vector PDF with embedded fonts, or lossless PNG at 600 ppi.
+  Output is vector SVG, vector PDF with embedded fonts, or lossless PNG at 600 ppi. SVG goes
+  straight into PowerPoint at the right size (see [Use in PowerPoint](#use-in-powerpoint)).
 - Draws reaction schemes with condition text above and below the arrow, with subscripts in formulas.
 - Builds SAR grids aligned on a common core (MCS), captioned with number, name and SDF properties such as IC50.
 - Standardizes molecules (largest fragment, neutralize, canonical tautomer) as an explicit, previewable and undoable
@@ -53,6 +54,19 @@ The folder is self-contained (about 230 MB unpacked): the two executables, a pri
 and Indigo, the style presets, fonts and icons. Keep the files together, because `chemstudio.exe` finds the engine
 and resources next to itself. To use another layout, set `CHEMSTUDIO_ROOT` to the folder that holds `engine\` and
 `resources\`. The desktop app needs the Microsoft Edge WebView2 runtime, which Windows 10 and 11 normally include.
+
+## Use in PowerPoint
+
+Structures, reaction schemes, grids and figure pages go into slides as vector pictures:
+
+1. Export as SVG, the default in the desktop app's **Export…** dialog. An agent or script gives an output name that
+   ends in `.svg`.
+2. In PowerPoint, choose **Insert > Pictures** and pick the file.
+
+The picture stays sharp at any zoom and arrives at the preset's physical size: with the 16:9 slide preset
+(`presentation_16x9`), bonds are 28.8 pt long and atom labels are 18 pt. Drawings made with the same preset therefore
+match each other on the slide. If you resize them, use the same scale for all of them. SVG pictures need
+PowerPoint 2019 or later, or Microsoft 365. For older versions, export PNG at 600 ppi.
 
 ## Use with AI agents (MCP)
 

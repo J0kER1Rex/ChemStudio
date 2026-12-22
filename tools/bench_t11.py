@@ -17,8 +17,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tests"))
 import harness  # noqa: E402
 from netwatch import tree_pids  # noqa: E402
+from package_windows import NAME  # noqa: E402
 
-PACKAGE = ROOT / "target/package/ChemStudio-0.1.0-win64"
+PACKAGE = ROOT / "target/package" / NAME
 SELFTEST = ROOT / "target/selftest/release/chemstudio-desktop.exe"
 ASPIRIN = "CC(=O)Oc1ccccc1C(=O)O"
 # 50 heavy atoms: a protected tetrapeptide.

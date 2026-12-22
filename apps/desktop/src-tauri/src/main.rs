@@ -219,7 +219,7 @@ fn dialog_open(window: tauri::WebviewWindow, kind: String) -> Option<String> {
 #[tauri::command]
 fn dialog_save(window: tauri::WebviewWindow, kind: Option<String>) -> Option<String> {
     let (filter, ext) = match kind.as_deref() {
-        Some("image") => (dialog::IMAGE_FILTER, "pdf"),
+        Some("image") => (dialog::IMAGE_FILTER, "svg"),
         _ => (dialog::PROJECT_FILTER, "chemproj"),
     };
     dialog::pick(owner(&window), true, filter, ext).map(|p| p.display().to_string())

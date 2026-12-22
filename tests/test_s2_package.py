@@ -15,7 +15,8 @@ from harness import CLI_EXE, McpClient
 from netwatch import endpoints, tree_pids
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGE = ROOT / "target/package/ChemStudio-0.1.0-win64"
+VERSION = re.search(r'^VERSION = "(.+)"', (ROOT / "tools/package_windows.py").read_text(encoding="utf-8"), re.M).group(1)
+PACKAGE = ROOT / f"target/package/ChemStudio-{VERSION}-win64"
 pytestmark = pytest.mark.skipif(not PACKAGE.is_dir(), reason="run tools/package_windows.py first")
 SMILES = "CC(=O)Oc1ccccc1C(=O)O aspirin\nC[C@H](N)C(=O)O alanine\nc1ccccc1 benzene\n"
 
@@ -65,6 +66,8 @@ def test_clean_path_runs_offline_and_matches_development_build(clean, tmp_path):
                                env=env if tag == "pkg" else None)
             assert p.returncode == 0, (tag, args, p.stderr)
         outputs[tag] = {n: (wdir / n).read_bytes() for n in ["grid.pdf", "grid.png", "grid.svg", "out.sdf"]}
+        # Indigo stamps the write time (to the minute) in each molfile header; the two runs may straddle a minute.
+        outputs[tag]["out.sdf"] = re.sub(rb"(?m)^(  -INDIGO-)\d{10}", rb"\1", outputs[tag]["out.sdf"])
     assert outputs["pkg"] == outputs["dev"], "packaged output differs from the development build"
 
     mcp = PackagedMcp(pkg / "chemstudio.exe", ws, env)

@@ -109,9 +109,13 @@ def test_preset_calibration_all_six(mcp, workspace):
         png = (workspace / f"{sid}.png").read_bytes()
         assert png_ppi(png) == 600
         # Label size from the capital H of "HO"/"NH2"/"N+" glyph outlines; wedges from the SVG.
-        mcp.ok("render_export", document_id="cal", molecule_id=ids[3], style_id=sid, output=f"{sid}_la.svg")
+        meta = mcp.ok("render_export", document_id="cal", molecule_id=ids[3], style_id=sid, output=f"{sid}_la.svg")
         mcp.ok("render_export", document_id="cal", molecule_id=ids[4], style_id=sid, output=f"{sid}_da.svg")
         la, da = (workspace / f"{sid}_la.svg").read_text(), (workspace / f"{sid}_da.svg").read_text()
+        # The file states its size in pt with K = 10 user units per pt, so PowerPoint inserts bonds at the preset length.
+        root = [float(v) for v in re.search(r"<svg[^>]*\swidth='([\d.]+)pt' height='([\d.]+)pt' "
+                                            r"viewBox='[\d.-]+ [\d.-]+ ([\d.]+) ([\d.]+)'", la).groups()]
+        assert root == pytest.approx([meta["width_pt"], meta["height_pt"], 10 * root[0], 10 * root[1]], abs=0.06), sid
         h_cap = max(glyph_heights(la, 2))  # N and H of NH2 (the subscript 2 is smaller)
         size = h_cap / CAP_HEIGHT
         assert abs(size - label) <= tol(label), (sid, size)
